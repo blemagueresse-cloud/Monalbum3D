@@ -1,0 +1,17 @@
+:root{--fond:#dfe8e4;--papier:#fff;--encre:#173a40;--accent:#b8325a}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0 auto;max-width:32rem;padding:1rem;background:var(--fond);color:var(--encre);font:1rem/1.5 system-ui,sans-serif}
+h1{font:800 2.6rem/1 "Bricolage Grotesque",sans-serif;margin:1rem 0}
+.carte,article{background:var(--papier);padding:.8rem;margin-bottom:1.5rem;box-shadow:0 2px 0 #173a4033}
+summary{font-weight:700;cursor:pointer}
+label{display:block;margin:.8rem 0}
+input,textarea{display:block;width:100%;font:inherit;padding:.6rem;border:1px solid #789;border-radius:4px}
+button{font:inherit;font-weight:700;width:100%;padding:.7rem;border:0;border-radius:4px;background:var(--accent);color:#fff;cursor:pointer}
+button:disabled{opacity:.5}
+.discret{background:none;color:var(--encre);text-decoration:underline;margin-bottom:.5rem}
+article img{display:block;width:100%;height:auto;min-height:8rem;background:#eee}
+p{overflow-wrap:anywhere;white-space:pre-wrap;margin:.5rem 0}
+small{opacity:.7}
+.com{border-top:1px solid #dde;padding-top:.4rem}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}

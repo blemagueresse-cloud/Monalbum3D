@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Notre album</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Notre album</h1>
+<p id="message" role="status"></p>
+
+<form id="entree" class="carte" hidden>
+  <label>Code d’accès <input id="code" type="password" required autocomplete="current-password"></label>
+  <button>Entrer</button>
+</form>
+
+<main id="album" hidden>
+  <details class="carte">
+    <summary>Publier une photo</summary>
+    <form id="publier">
+      <label>Photo <input id="fichier" type="file" accept="image/*" required></label>
+      <label>Pseudo <input id="pseudo" maxlength="30" required></label>
+      <label>Commentaire <textarea id="texte" maxlength="500"></textarea></label>
+      <button>Publier</button>
+    </form>
+  </details>
+  <button id="actualiser" class="discret">Actualiser</button>
+  <div id="fil"></div>
+  <button id="plus" class="discret" hidden>Voir les photos plus anciennes</button>
+  <button id="sortir" class="discret">Quitter l’album</button>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
